@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MBTI Insight Test</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="intro">
+        <div>
+          <p class="eyebrow">MBTI Insight Test</p>
+          <h1>내가 세상을 다루는 방식을 읽어보세요</h1>
+        </div>
+        <div>
+          <p class="lead">
+            12개의 짧은 질문에 답하면 성향 조합, 유형 설명, 지금의 나에게 맞는 조언과 제안을 보여드립니다.
+          </p>
+          <a class="side-link" href="racing.html">자동차 게임 열기</a>
+        </div>
+      </section>
+
+      <section class="test-shell" aria-live="polite">
+        <div class="progress-row">
+          <span id="stepText">1 / 12</span>
+          <div class="progress-track" aria-hidden="true">
+            <div id="progressBar" class="progress-bar"></div>
+          </div>
+        </div>
+
+        <article id="questionCard" class="question-card">
+          <p id="dimension" class="dimension">E / I</p>
+          <h2 id="questionText"></h2>
+          <div id="answerList" class="answer-list"></div>
+        </article>
+
+        <article id="resultCard" class="result-card hidden">
+          <div class="result-top">
+            <div>
+              <p class="eyebrow">Your Type</p>
+              <h2 id="typeCode"></h2>
+              <p id="typeName" class="type-name"></p>
+            </div>
+            <button id="restartBtn" type="button">다시 하기</button>
+          </div>
+
+          <div class="score-grid" id="scoreGrid"></div>
+
+          <section class="insight-grid">
+            <div>
+              <h3>유형 설명</h3>
+              <p id="description"></p>
+            </div>
+            <div>
+              <h3>핵심 통찰</h3>
+              <p id="insight"></p>
+            </div>
+            <div>
+              <h3>오늘의 조언</h3>
+              <p id="advice"></p>
+            </div>
+            <div>
+              <h3>제안</h3>
+              <p id="suggestion"></p>
+            </div>
+          </section>
+        </article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
